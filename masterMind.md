@@ -1,15 +1,29 @@
-# Hypothesis API
+# QA AI Assistant
 
 ## Objetivo
-- Validar uma hipótese de negócio por meio de uma API simples e iterável.
+- Evoluir o projeto para um assistente de Engenharia de Qualidade que ajuda a gerar artefatos de teste.
+- Reduzir a manualidade na criação de cenários de teste, sem automatizar a execução de testes.
+- Manter o MVP simples, claro e alinhado à estrutura existente.
 
 ## Pergunta central
-- Qual valor a API precisa entregar para validar a hipótese com o menor esforço possível?
+- Como entregar valor ao QA ao gerar histórias de usuário, casos de teste e documentação de forma rápida e reproduzível?
+
+## Escopo
+- Reutilizar a estrutura existente em `qa-ai-assistant/`:
+  - `.github/`
+  - `templates/`
+  - `examples/`
+  - `README.md`
+- Não criar novas pastas desnecessárias.
+- Focar na geração de artefatos e no suporte ao fluxo de QA.
 
 ## Próximos passos
-- Definir o contrato inicial da API.
-- Implementar um endpoint mínimo de saúde.
-- Coletar feedback e ajustar a proposta.
+- Consolidar os exemplos de US em `examples/us/`.
+- Mover as rotas HTTP para `examples/api/`.
+- Atualizar os templates com formato padrão para história e caso de teste.
+- Documentar o uso do assistente no `README.md`.
+- Definir prompts de Copilot que guiem o QA na criação dos artefatos.
 
 ## Observações
-- O foco inicial é rapidez, clareza e facilidade de evolução.
+- Priorizar clareza, simplicidade e facilidade de evolução.
+- O projeto deve ser um auxiliar de QA, não uma plataforma de execução de testes.
