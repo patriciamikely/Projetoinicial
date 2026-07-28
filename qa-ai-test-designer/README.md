@@ -1,24 +1,17 @@
-# QA AI Test Designer
+# Projeto de API para validação de hipótese
 
-Estrutura inicial para organizar histórias de usuário, casos de teste e prompts para geração assistida de cenários de teste.
+Este repositório agora foi reorganizado para servir como base de um projeto de API simples, com foco em validar uma hipótese de forma rápida.
 
-## Estrutura
+## Objetivo
+- Criar uma API mínima para testar uma ideia com o menor esforço possível.
+- Manter o projeto enxuto e fácil de evoluir.
 
-- .github/copilot-instructions.md
-- templates/
-  - historia.template.md
-  - caso-teste.template.md
-  - checklist-historia.md
-- examples/saucedemo/
-  - US001-Login.md
-  - US002-Catalogo.md
-  - US003-Carrinho.md
-  - US004-Checkout.md
-  - US005-Checkout-Overview.md
-- prompts/gerar-casos.prompt.md
+## Estrutura inicial
+- app/ - aplicação da API
+- docs/ - notas e decisões de produto
+- tests/ - testes de comportamento
 
-## Como usar
-
-1. Preencha uma história no modelo de templates/historia.template.md.
-2. Use o prompt em prompts/gerar-casos.prompt.md para gerar casos de teste com ajuda de IA.
-3. Consulte os exemplos em examples/saucedemo/ para referência.
+## Próximos passos
+1. Definir o cenário da hipótese.
+2. Implementar o primeiro endpoint.
+3. Validar o fluxo com testes simples.

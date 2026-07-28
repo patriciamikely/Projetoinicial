@@ -1,16 +1,15 @@
-# Anotações Diárias
+# Hypothesis API
 
-## Data
-- 
+## Objetivo
+- Validar uma hipótese de negócio por meio de uma API simples e iterável.
 
-## Tarefas do dia
-- 
-
-## Observações
-- 
+## Pergunta central
+- Qual valor a API precisa entregar para validar a hipótese com o menor esforço possível?
 
 ## Próximos passos
-- 
+- Definir o contrato inicial da API.
+- Implementar um endpoint mínimo de saúde.
+- Coletar feedback e ajustar a proposta.
 
-## Aprendizados e atualização de informações
-- 
+## Observações
+- O foco inicial é rapidez, clareza e facilidade de evolução.
