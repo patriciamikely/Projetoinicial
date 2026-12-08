@@ -12,6 +12,8 @@ Verifique:
 - Fluxos Alternativos
 - Dependências
 - Ambiguidades
+- Possíveis riscos
+- Possíveis gaps
 - Informações faltantes
 
 Retorne um relatório no formato:

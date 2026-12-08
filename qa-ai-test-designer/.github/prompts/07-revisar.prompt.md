@@ -14,4 +14,6 @@ Ausência de pré-condições
 
 Ausência de massa
 
-Retorne sugestões de melhoria.
+Necessidade de quantidade de cenários
+
+Retorne sugestões de melhorias.

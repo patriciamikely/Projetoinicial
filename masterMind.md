@@ -2,7 +2,7 @@
 
 ## Objetivo
 - Evoluir o projeto para um assistente de Engenharia de Qualidade que ajuda a gerar artefatos de teste.
-- Reduzir a manualidade na criação de cenários de teste, sem automatizar a execução de testes.
+- Reduzir a manualidade na criação de cenários de teste.
 - Manter o MVP simples, claro e alinhado à estrutura existente.
 
 ## Pergunta central

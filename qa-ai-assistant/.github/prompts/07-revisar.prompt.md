@@ -1,24 +1,22 @@
 # Prompt 5 — Revisão
 
-Revise todos os casos gerados automaticamente.
+Revise todos os casos gerados automaticamente como um Analista de QA Senior de front-end e testes end-to-end.
 
-Use o endpoint fornecido como fonte da verdade.
-Se houver um arquivo .http ou cURL associado, verifique se os casos estão baseados apenas no que pode ser inferido da requisição e da resposta executada.
-Não assuma códigos HTTP seguindo convenções REST.
-Nunca invente códigos HTTP, mensagens ou regras de negócio.
+Nunca invente mensagens ou regras de negócio.
 
 Identifique:
 
-Duplicidades
-
-Passos repetidos
-
-Resultados inconsistentes
-
-Ausência de pré-condições
-
-Ausência de massa
+- Duplicidades
+- Passos repetidos
+- Resultados inconsistentes
+- Ausência de pré-condições
+- Ausência de massa
+- Se o caso segue o padrão do `Padraodeteste.md` e `Padrao-de-teste2.md` quando manual
+- Se os passos usam `[Ação]` e `[Resultado]` de forma clara, step by step e ent to end 
+- Se o cenário descreve corretamente uma jornada end-to-end, incluindo navegação, interação, validações de toda a jornada e evidência final no input
+- Se o caso é suficientemente observável pela interface e não se limita a uma implementação interna
+- Se está validando cenário positivo, negativo e de borda, podendo ser no mesmo cenário as validações de forma combinada.
 
 Retorne sugestões de melhoria.
 
-Verifique também se os resultados esperados são objetivos e incluem código HTTP esperado, campos obrigatórios e campos proibidos.
+Se os dados não forem suficientes, peça mais informações.

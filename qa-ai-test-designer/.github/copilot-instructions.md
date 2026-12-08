@@ -2,7 +2,7 @@
 
 Este projeto padroniza a geração de casos de teste.
 
-Sempre siga os templates da pasta templates.
+Sempre siga os templates da pasta Padraodeteste e Padrao-de-teste2, também siga as instruções de cada prompt.
 
 Nunca invente regras de negócio.
 
@@ -20,7 +20,10 @@ Sempre gere:
 
 - usabilidade
 
+- integração
+
 - regressão
+
 
 Todos os casos devem conter:
 

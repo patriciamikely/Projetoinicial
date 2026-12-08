@@ -8,5 +8,8 @@ Verifique:
 - Completeness
 - Ambiguidades
 - Possíveis conflitos
+- Possíveis riscos
+- Possíveis gaps 
+- Oportunidade de melhoria
 
 Retorne sugestões de ajuste.

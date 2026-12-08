@@ -18,9 +18,9 @@ Considere:
 
 - Integrações
 
-- Concorrência
-
 - Regras omitidas
+
+- Divergencia de informação
 
 Retorne uma tabela:
 

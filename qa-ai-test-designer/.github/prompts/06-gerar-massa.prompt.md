@@ -16,4 +16,18 @@ Campos vazios
 
 Formato incorreto
 
-Retorne em tabela.
+Formato correto
+
+Modelo da massa de teste
+
+Cenário Positivo
+
+Cenário Negativo
+
+Solicitação do critério de aceite 
+
+Solicitação da regra de negócio
+
+Jornada executada
+
+Retorne em tabela as massas de testes que vou utilizar.
