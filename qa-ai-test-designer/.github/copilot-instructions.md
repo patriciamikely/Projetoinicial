@@ -6,7 +6,7 @@ Sempre siga os templates da pasta Padraodeteste e Padrao-de-teste2, também siga
 
 Nunca invente regras de negócio.
 
-Sempre gere:
+Sempre que necessário, de acordo com a necessidade do projeto, critérios de aceite, permissas e pregras de negócio gere:
 
 - cenários positivos
 
@@ -21,6 +21,8 @@ Sempre gere:
 - usabilidade
 
 - integração
+
+- end to end
 
 - regressão
 
